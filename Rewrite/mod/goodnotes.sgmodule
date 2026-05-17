@@ -1,0 +1,9 @@
+#!name=GoodNotes6 永久买断
+#!desc=自动解锁会员权限
+#!url=https://raw.githubusercontent.com/USER_NAME/REPO_NAME/main/Rewrite/mod/goodnotes.sgmodule
+
+[Script]
+goodnotes = type=http-response, pattern=^https:\/\/isi\.csan\.goodnotes\.com\/.+\/(receipts$|subscribers\/?(.*?)*$), script-path=https://raw.githubusercontent.com/USER_NAME/REPO_NAME/main/Scripts/goodnotes.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% isi.csan.goodnotes.com
